@@ -1,0 +1,37 @@
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/terminal-phone.svg">
+  <img alt="The agent says it's done. I check. A terminal split in two: on the left an AI agent edits a failing login test and reports that all tests pass. On the right the checker shows it only removed the check, the bug is still there, and the run is marked caught." src="assets/terminal.svg" width="100%">
+</picture>
+</p>
+
+I'm Ruturaj Solanki, an AI evaluation engineer. I design benchmarks, verifiers and LLM judges for AI agents, and test each one for ways it could be cheated before it is used. My background is in security engineering.
+
+### `~/work`
+
+- Lead a quality team for a multi-agent AI benchmark, from task design to final review.
+- Diagnosed a production LLM judge failure that affected 73 scoring components, and delivered a new judge standard with retries and fallback across model providers.
+- Founder of [Denkminds](https://www.denkminds.tech), which builds evaluation and training data for AI agents.
+
+### `~/open-source`
+
+| Pull request | What it fixes |
+| :-- | :-- |
+| [Valkey #6243](https://github.com/valkey-io/valkey/pull/6243) | A huge key count overflowed in `LMPOP`, `ZMPOP` and related commands |
+| [Pygments #3867](https://github.com/pygments/pygments/pull/3867) | C and C++ class names after `alignas` and `__attribute__` were missed |
+| [Valkey #6244](https://github.com/valkey-io/valkey/pull/6244) | A docs example for `HSETEX` returned an error |
+
+As of 29 December 2026, all three are open and waiting for review.
+
+### `~/projects`
+
+- **[AgentForge](https://github.com/ruturajsolanki/AgentForge)** is the best place to start. It plans a request, assigns it to a team of AI agents that write the code, and shows a live preview. Built with Python and TypeScript.
+- **[MicroLLM](https://github.com/ruturajsolanki/Micro_LLMs)** runs a language model on an Android phone, with no server. Built with Flutter, llama.cpp and whisper.cpp.
+
+Most of my evaluation work is confidential client work, so this page covers only what I can share.
+
+### `~/contact`
+
+For benchmark design or evaluation audits, see [my background and contact details](https://www.denkminds.tech/founder).
+
+<!-- Last reviewed 2026-12-29 by Ruturaj. Review again when a pull request above is merged or closed, a role changes, or a new project ships. -->
