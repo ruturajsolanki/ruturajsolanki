@@ -21,12 +21,13 @@ I'm Ruturaj Solanki, an AI evaluation engineer. I design benchmarks, verifiers a
 | [mutmut #747](https://github.com/boxed/mutmut/pull/747) | `mutmut results --all` stopped with an error | **Merged** |
 | [scrcpy #7292](https://github.com/Genymobile/scrcpy/pull/7292) | The phone could miss a mouse release and stay pressed after a drag | Open |
 | [tmux #6103](https://github.com/tmux/tmux/pull/6103) | Settings and key bindings with a quote and a backslash changed when saved and loaded | Open |
+| [tmux #6105](https://github.com/tmux/tmux/pull/6105) | Key bindings that type a semicolon were lost when saved and loaded | Open |
 | [Valkey #6243](https://github.com/valkey-io/valkey/pull/6243) | A huge key count overflowed in `LMPOP`, `ZMPOP` and related commands | Open |
 | [isort #2939](https://github.com/PyCQA/isort/pull/2939) | A second run could spread a `noqa` comment to an import it was not written for | Open |
 | [Pygments #3867](https://github.com/pygments/pygments/pull/3867) | C and C++ class names after `alignas` and `__attribute__` were missed | Open |
 | [Valkey #6244](https://github.com/valkey-io/valkey/pull/6244) | A docs example for `HSETEX` returned an error | Open |
 
-As of 30 December 2026, two are merged and six are open.
+As of 30 December 2026, two are merged and seven are open.
 
 ### `~/projects`
 
