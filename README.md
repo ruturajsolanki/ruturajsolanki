@@ -15,16 +15,16 @@ I'm Ruturaj Solanki, an AI evaluation engineer. I design benchmarks, verifiers a
 
 ### `~/open-source`
 
-| Pull request | What it fixes |
-| :-- | :-- |
-| [Valkey #6243](https://github.com/valkey-io/valkey/pull/6243) | A huge key count overflowed in `LMPOP`, `ZMPOP` and related commands |
-| [isort #2939](https://github.com/PyCQA/isort/pull/2939) | A second run could spread a `noqa` comment to an import it was not written for |
-| [Pygments #3867](https://github.com/pygments/pygments/pull/3867) | C and C++ class names after `alignas` and `__attribute__` were missed |
-| [mutmut #746](https://github.com/boxed/mutmut/pull/746) | Ignored files were reported as changed when a project sat in a subfolder |
-| [mutmut #747](https://github.com/boxed/mutmut/pull/747) | `mutmut results --all` stopped with an error |
-| [Valkey #6244](https://github.com/valkey-io/valkey/pull/6244) | A docs example for `HSETEX` returned an error |
+| Pull request | What it fixes | Status |
+| :-- | :-- | :-- |
+| [mutmut #746](https://github.com/boxed/mutmut/pull/746) | Ignored files were reported as changed when a project sat in a subfolder | **Merged** |
+| [Valkey #6243](https://github.com/valkey-io/valkey/pull/6243) | A huge key count overflowed in `LMPOP`, `ZMPOP` and related commands | Open |
+| [isort #2939](https://github.com/PyCQA/isort/pull/2939) | A second run could spread a `noqa` comment to an import it was not written for | Open |
+| [Pygments #3867](https://github.com/pygments/pygments/pull/3867) | C and C++ class names after `alignas` and `__attribute__` were missed | Open |
+| [mutmut #747](https://github.com/boxed/mutmut/pull/747) | `mutmut results --all` stopped with an error | Open |
+| [Valkey #6244](https://github.com/valkey-io/valkey/pull/6244) | A docs example for `HSETEX` returned an error | Open |
 
-As of 29 December 2026, all six are open and waiting for review.
+As of 29 December 2026, one is merged and five are waiting for review.
 
 ### `~/projects`
 
