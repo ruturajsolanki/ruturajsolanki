@@ -22,12 +22,15 @@ I'm Ruturaj Solanki, an AI evaluation engineer. I design benchmarks, verifiers a
 | [tmux #6103](https://github.com/tmux/tmux/pull/6103) | Settings and key bindings with a quote and a backslash changed when saved and loaded | **Accepted** |
 | [tmux #6105](https://github.com/tmux/tmux/pull/6105) | Key bindings that type a semicolon were lost when saved and loaded | **Accepted** |
 | [scrcpy #7292](https://github.com/Genymobile/scrcpy/pull/7292) | The phone could miss a mouse release and stay pressed after a drag | Open |
+| [kitty #11290](https://github.com/kovidgoyal/kitty/pull/11290) | A removed environment variable came back with a wrong value when a session was saved and loaded | Open |
+| [calibre #3725](https://github.com/kovidgoyal/calibre/pull/3725) | Paragraphs in the description of an FB2 book were joined together | Open |
+| [nnn #2203](https://github.com/jarun/nnn/pull/2203) | Editing the selection could cut the last path short and select a different file | Open |
 | [Valkey #6243](https://github.com/valkey-io/valkey/pull/6243) | A huge key count overflowed in `LMPOP`, `ZMPOP` and related commands | Open |
 | [isort #2939](https://github.com/PyCQA/isort/pull/2939) | A second run could spread a `noqa` comment to an import it was not written for | Open |
 | [Pygments #3867](https://github.com/pygments/pygments/pull/3867) | C and C++ class names after `alignas` and `__attribute__` were missed | Open |
 | [Valkey #6244](https://github.com/valkey-io/valkey/pull/6244) | A docs example for `HSETEX` returned an error | Open |
 
-As of 30 December 2026, two are merged, two are accepted and five are open. tmux applies accepted fixes through OpenBSD, so GitHub shows them as closed.
+As of 30 December 2026, two are merged, two are accepted and eight are open. tmux applies accepted fixes through OpenBSD, so GitHub shows them as closed.
 
 ### `~/projects`
 
