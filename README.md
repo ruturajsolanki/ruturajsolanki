@@ -28,9 +28,10 @@ I'm Ruturaj Solanki, an AI evaluation engineer. I design benchmarks, verifiers a
 | [Valkey #6243](https://github.com/valkey-io/valkey/pull/6243) | A huge key count overflowed in `LMPOP`, `ZMPOP` and related commands | Open |
 | [isort #2939](https://github.com/PyCQA/isort/pull/2939) | A second run could spread a `noqa` comment to an import it was not written for | Open |
 | [Pygments #3867](https://github.com/pygments/pygments/pull/3867) | C and C++ class names after `alignas` and `__attribute__` were missed | Open |
+| [Jarvis #80](https://github.com/adewaskar/jarvis/pull/80) | In read-only mode, a search could show what is inside `.env` and key files | Open |
 | [Valkey #6244](https://github.com/valkey-io/valkey/pull/6244) | A docs example for `HSETEX` returned an error | Open |
 
-As of 1 January 2027, five are merged, two are accepted and five are open. tmux applies accepted fixes through OpenBSD, so GitHub shows them as closed.
+As of 2 January 2027, five are merged, two are accepted and six are open. tmux applies accepted fixes through OpenBSD, so GitHub shows them as closed.
 
 ### `~/projects`
 
@@ -43,4 +44,4 @@ Most of my evaluation work is confidential client work, so this page covers only
 
 For benchmark design or evaluation audits, see [my background and contact details](https://www.denkminds.tech/founder).
 
-<!-- Last reviewed 2027-01-01 by Ruturaj. Review again when a pull request above is merged or closed, a role changes, or a new project ships. -->
+<!-- Last reviewed 2027-01-02 by Ruturaj. Review again when a pull request above is merged or closed, a role changes, or a new project ships. -->
